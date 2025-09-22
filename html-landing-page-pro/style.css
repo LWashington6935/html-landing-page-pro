@@ -1,0 +1,9 @@
+/* Additional styles (non-critical) */
+.btn-ghost{background:transparent;border:1px solid #ffffff2a;padding:.8rem 1rem;border-radius:1rem}
+.btn-ghost:focus{outline:var(--ring)}
+/* Print-friendly adjustments */
+@media print{
+  header, .navlinks, .cart, .form, .gallery picture source { display:none !important; }
+  .cta{display:none}
+  a[href]::after{content:" (" attr(href) ")"; font-size:10px; color:#666}
+}
